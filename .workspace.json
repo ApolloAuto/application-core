@@ -1,1 +1,7 @@
-.workspace.json.x86_64
+{
+    "repositories" : [
+        {"name": "apollo-universe-11", "version": "11.0.0"},
+        {"name": "apollo-tools", "version": "9.2.0"},
+        {"name": "apollo-core", "version": "9.2.0"}
+    ]
+}

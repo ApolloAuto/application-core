@@ -1,0 +1,5 @@
+{
+    "repositories" : [
+        {"name": "apollo-core-jammy-arm-11pro", "version": "11pro-r1"}
+    ]
+}
